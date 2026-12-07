@@ -1,0 +1,48 @@
+# Datasets
+/datasets/
+*.zip
+
+# fine-tuned weights
+/weights/
+/trained_weights/
+/test_weights/
+
+# Temporary experimental results
+/results/test_results.csv
+
+# Temporary scripts and reports
+/scripts.py
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+.AppleDouble
+._*
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
